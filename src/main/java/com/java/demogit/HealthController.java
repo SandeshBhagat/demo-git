@@ -10,7 +10,7 @@ public class HealthController {
 
     @GetMapping
     public String hello(){
-        return "Hello Git";
+        return "Hello Git pull";
     }
 
     @GetMapping("getName")
